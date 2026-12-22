@@ -1,0 +1,10 @@
+let employeename = prompt("Enter employee name:");
+let monthlysalary = Number(prompt("Enter monthly salary:"));
+let annualsalary = monthlysalary * 12;
+const flattax = 0.10;
+let tax = annualsalary * flattax;
+let finalsalary = annualsalary - tax;
+console.log("Employee Name: " + employeename);
+console.log("Salary Before Tax: " + annualsalary);
+console.log("Tax: " + tax);
+console.log("Salary After Tax: " + finalsalary);
